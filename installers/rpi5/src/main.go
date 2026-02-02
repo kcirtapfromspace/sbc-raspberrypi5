@@ -33,7 +33,7 @@ func (i *RpiInstaller) GetOptions(extra rpiOptions) (overlay.Options, error) {
 		Name: "rpi5",
 		KernelArgs: []string{
 			"console=tty0",
-			"console=ttyAMA0,115200",
+			"console=ttyAMA10,115200",
 			"sysctl.kernel.kexec_load_disabled=1",
 			"talos.dashboard.disabled=1",
 		},
